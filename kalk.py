@@ -3,7 +3,7 @@ def base_converter(number_str, from_base, to_base):
   try:
     decimal_number = int(number_str, from_base)
   except ValueError:
-    return 'Ошибка: число или основание введены некорректно.'
+    return 'Ошибка: число или основание введены неправильно.'
 
   if decimal_number == 0:
     return '0'
@@ -20,7 +20,6 @@ def base_converter(number_str, from_base, to_base):
     n //= to_base
 
   return ''.join(reversed(res))
-
 
 if __name__ == '__main__':
   print('Калькулятор систем счисления')
